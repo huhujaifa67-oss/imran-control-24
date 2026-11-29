@@ -2,7 +2,7 @@
   "enabled": true,
   "mode": "allowlist",
   "message": "",
-  "allowed": [
+  "allowed": ["IMR-Q73D-QEQB",
     { "id": "IMR-FGJP-LSD4", "until": "2027-12-31" }
   ],
   "blocked": [],
