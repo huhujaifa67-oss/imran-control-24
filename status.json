@@ -8,7 +8,7 @@
     { "id": "IMR-FGJP-LSD4", "until": "2027-12-31" }
   ],
   "blocked": [],
-  "blocked_message": "✰ আপনার মেথড চালু নেই যোগাযোগ করুন: নিচের ⇩ Telegram বাটন চাপুন.",
+  "blocked_message": "✰ আপনার মেথড চালু করতে, মেথডে থাকা আইডি টা টেলিগ্রাম বটে পাঠান।",
   "links": {
     "tiktok": "https://www.tiktok.com/@md_imran_0132",
     "telegram": "https://t.me/imran_khan013",
