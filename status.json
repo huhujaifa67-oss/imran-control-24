@@ -16,7 +16,7 @@
     "IMR-FF2N-5M34"
   ],
   "blocked": [
-    "IMR-K674-K8WG"
+    "IMR-K674-K8WG","IMR-FF2N-5M34"
   ],
   "blocked_message": "✰ আপনার মেথড চালু করতে, মেথডে থাকা আইডি টা টেলিগ্রাম বটে পাঠান।",
   "links": {
