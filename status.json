@@ -1,7 +1,7 @@
 {
   "enabled": true,
   "mode": "allowlist",
-  "message": "",
+  "message": "যে কোন সমস্যার সম্মুখীন হলে গ্রুপে জানান, ধন্যবাদ",
   "allowed": [
     "IMR-Q73D-QEQB",
     "IMR-8J66-9WH4",
@@ -19,10 +19,9 @@
     "IMR-CXWQ-FS8D"
   ],
   "blocked": [
-    "IMR-K674-K8WG",
-    "IMR-FF2N-5M34"
+    ""
   ],
-  "blocked_message": "✰ আপনার মেথড চালু করতে, মেথডে থাকা আইডি টা টেলিগ্রাম বটে পাঠান।",
+  "blocked_message": "✰ আপনার মেথড চালু করতে, মেথডে থাকা আইডি টি টেলিগ্রাম বটে পাঠান।",
   "links": {
     "tiktok": "https://www.tiktok.com/@md_imran_0132",
     "telegram": "https://t.me/imran_khan013",
