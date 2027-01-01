@@ -1,7 +1,7 @@
 {
-  "enabled": true,
+  "enabled": false,
   "mode": "allowlist",
-  "message": "",
+  "message": "এই ভার্ষন টি আপডেট করা হয়েছে, টেলিগ্রাম থেকে নতুন ভার্ষন ডাউনলোড করুন।",
   "allowed": [
     "IMR-Q73D-QEQB",
     "IMR-8J66-9WH4",
